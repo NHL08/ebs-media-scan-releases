@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.5.2",
+          "buildVersion": "12",
+          "date": "2026-12-01",
+          "localizedDescription": "• Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật ở nền",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa",
+          "size": 2580011,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "11",
           "date": "2026-11-12",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.5/EbsMediaScan.ipa",
           "size": 1403885,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.0.0",
-          "buildVersion": "2",
-          "date": "2026-11-06",
-          "localizedDescription": "• Bản đầu tiên",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/ios-v1.0.0/EbsMediaScan.ipa",
-          "size": 1403567,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.5.1",
-      "versionDate": "2026-11-12",
-      "versionDescription": "• Hướng dẫn sử dụng viết lại\n• Cài đặt hiện đúng thời điểm tải dữ liệu",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.1/EbsMediaScan.ipa",
-      "size": 2576349
+      "version": "2.5.2",
+      "versionDate": "2026-12-01",
+      "versionDescription": "• Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật ở nền",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa",
+      "size": 2580011
     }
   ],
   "news": []
