@@ -1,12 +1,11 @@
 {
-  "version": "2.5.1",
-  "build": 12,
+  "version": "2.5.2",
+  "build": 13,
   "notes": [
-    "Hướng dẫn sử dụng viết lại cho điện thoại",
-    "Cài đặt hiện đúng thời điểm tải dữ liệu lần cuối"
+    "Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật tin mới ở nền; màn Nguồn tin gọn hơn."
   ],
-  "size": 2296928,
-  "sha256": "0dd648a93e6d5b16dc167c6204ae40d9e6e2f585c875c1e0b983aa63a19dd150",
-  "date": "2026-11-12",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.1/EbsMediaScan.apk"
+  "size": 2298076,
+  "sha256": "44eea2d376893a1a8fae0d398f3ae37bbfbbcc716bc499db4c140e7722aef81e",
+  "date": "2026-11-20",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.apk"
 }
