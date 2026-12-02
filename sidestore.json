@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.7.0",
+          "buildVersion": "15",
+          "date": "2026-12-02",
+          "localizedDescription": "• Đồng bộ phiên bản với máy tính",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.0/EbsMediaScan.ipa",
+          "size": 2587959,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.6.1",
           "buildVersion": "14",
           "date": "2026-12-02",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.8/EbsMediaScan.ipa",
           "size": 1434293,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.3.7",
-          "buildVersion": "5",
-          "date": "2026-11-06",
-          "localizedDescription": "• Quản trị trên điện thoại cho máy được cấp quyền",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.7/EbsMediaScan.ipa",
-          "size": 1432227,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.6.1",
+      "version": "2.7.0",
       "versionDate": "2026-12-02",
       "versionDescription": "• Đồng bộ phiên bản với máy tính",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.1/EbsMediaScan.ipa",
-      "size": 2586094
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.0/EbsMediaScan.ipa",
+      "size": 2587959
     }
   ],
   "news": []
