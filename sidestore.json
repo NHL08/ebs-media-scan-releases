@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.0",
+          "buildVersion": "13",
+          "date": "2026-12-02",
+          "localizedDescription": "• Gộp biểu đồ 60 ngày với xu hướng, đám mây từ khoá hình tròn",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa",
+          "size": 2585277,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "12",
           "date": "2026-12-01",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.6/EbsMediaScan.ipa",
           "size": 1403383,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.3.5",
-          "buildVersion": "3",
-          "date": "2026-11-06",
-          "localizedDescription": "• Gộp chung bản phát hành với máy tính và Android",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.5/EbsMediaScan.ipa",
-          "size": 1403885,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.5.2",
-      "versionDate": "2026-12-01",
-      "versionDescription": "• Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật ở nền",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa",
-      "size": 2580011
+      "version": "2.6.0",
+      "versionDate": "2026-12-02",
+      "versionDescription": "• Gộp biểu đồ 60 ngày với xu hướng, đám mây từ khoá hình tròn",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa",
+      "size": 2585277
     }
   ],
   "news": []
