@@ -1,11 +1,11 @@
 {
-  "version": "2.5.2",
-  "build": 12,
+  "version": "2.6.0",
+  "build": 13,
   "notes": [
-    "Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật ở nền"
+    "Gộp biểu đồ 60 ngày với xu hướng, đám mây từ khoá hình tròn"
   ],
-  "size": 2580011,
-  "sha256": "827ae609ac53c63a4987aaa0d00a0ff9591c5fb1c7ec36825ff70267506f6ade",
-  "date": "2026-12-01",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa"
+  "size": 2585277,
+  "sha256": "8df74b7ef3f8bb1195ab2fdc8bac3d114895f8ddea0560e0c2c93346cc23876a",
+  "date": "2026-12-02",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa"
 }
