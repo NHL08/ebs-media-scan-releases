@@ -1,11 +1,11 @@
 {
-  "version": "2.5.2",
-  "build": 13,
+  "version": "2.6.0",
+  "build": 14,
   "notes": [
-    "Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật tin mới ở nền; màn Nguồn tin gọn hơn."
+    "Gộp biểu đồ 60 ngày với xu hướng từ khoá, đám mây từ khoá hình tròn, xem được đám mây khi mất mạng, đổi tên nhóm thành Trực quan hoá dữ liệu."
   ],
-  "size": 2298076,
-  "sha256": "44eea2d376893a1a8fae0d398f3ae37bbfbbcc716bc499db4c140e7722aef81e",
-  "date": "2026-11-20",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.apk"
+  "size": 2299908,
+  "sha256": "19f904b98e93300f1287ff5c2d5d6ed304ead08637df5484101fbe74a08a5d47",
+  "date": "2026-12-02",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.apk"
 }
