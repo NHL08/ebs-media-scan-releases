@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "14",
+          "date": "2026-12-02",
+          "localizedDescription": "• Đồng bộ phiên bản với máy tính",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.1/EbsMediaScan.ipa",
+          "size": 2586094,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.6.0",
           "buildVersion": "13",
           "date": "2026-12-02",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.7/EbsMediaScan.ipa",
           "size": 1432227,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.3.6",
-          "buildVersion": "4",
-          "date": "2026-11-06",
-          "localizedDescription": "• Hiện đủ tất cả tin như trên máy tính\n• Cài đặt › Cập nhật gọn hơn",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.3.6/EbsMediaScan.ipa",
-          "size": 1403383,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.6.0",
+      "version": "2.6.1",
       "versionDate": "2026-12-02",
-      "versionDescription": "• Gộp biểu đồ 60 ngày với xu hướng, đám mây từ khoá hình tròn",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa",
-      "size": 2585277
+      "versionDescription": "• Đồng bộ phiên bản với máy tính",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.1/EbsMediaScan.ipa",
+      "size": 2586094
     }
   ],
   "news": []
