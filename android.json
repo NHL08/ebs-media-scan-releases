@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "build": 14,
+  "version": "2.6.1",
+  "build": 15,
   "notes": [
-    "Gộp biểu đồ 60 ngày với xu hướng từ khoá, đám mây từ khoá hình tròn, xem được đám mây khi mất mạng, đổi tên nhóm thành Trực quan hoá dữ liệu."
+    "Đồng bộ phiên bản với máy tính, không đổi tính năng trên điện thoại."
   ],
-  "size": 2299908,
-  "sha256": "19f904b98e93300f1287ff5c2d5d6ed304ead08637df5484101fbe74a08a5d47",
+  "size": 2300116,
+  "sha256": "2da6d3c1fe3afcba1fcf660f44b07b74570160dfd8c361ff199d5f21bdc581ca",
   "date": "2026-12-02",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.apk"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.1/EbsMediaScan.apk"
 }
