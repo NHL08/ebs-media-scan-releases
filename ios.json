@@ -1,11 +1,11 @@
 {
-  "version": "2.6.0",
-  "build": 13,
+  "version": "2.6.1",
+  "build": 14,
   "notes": [
-    "Gộp biểu đồ 60 ngày với xu hướng, đám mây từ khoá hình tròn"
+    "Đồng bộ phiên bản với máy tính"
   ],
-  "size": 2585277,
-  "sha256": "8df74b7ef3f8bb1195ab2fdc8bac3d114895f8ddea0560e0c2c93346cc23876a",
+  "size": 2586094,
+  "sha256": "bdbee6f173c1b3dcb0b7b0e33a608331fa10a3cdb79a363fe9745340c21883b8",
   "date": "2026-12-02",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.1/EbsMediaScan.ipa"
 }
