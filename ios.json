@@ -1,11 +1,11 @@
 {
-  "version": "2.7.0",
-  "build": 15,
+  "version": "2.7.1",
+  "build": 16,
   "notes": [
     "Đồng bộ phiên bản với máy tính"
   ],
-  "size": 2587959,
-  "sha256": "a874220024aa9d0a37e08c6e50bd4591d164800fdaa27192826ea8dba2ff1e5b",
-  "date": "2026-12-02",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.0/EbsMediaScan.ipa"
+  "size": 2588695,
+  "sha256": "31124f8d8c4406b22f162268b02a7af4d9018477bf29df6ee57393e3c3097b4f",
+  "date": "2026-12-03",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.1/EbsMediaScan.ipa"
 }
