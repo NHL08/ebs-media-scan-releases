@@ -1,11 +1,11 @@
 {
-  "version": "2.7.0",
-  "build": 16,
+  "version": "2.7.1",
+  "build": 17,
   "notes": [
     "Đồng bộ phiên bản với máy tính, không đổi tính năng trên điện thoại."
   ],
-  "size": 2300692,
-  "sha256": "4325b0657d391b7a071e7f2694c2ae44a856fb0d312331e65f7e888baab4a576",
-  "date": "2026-12-02",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.0/EbsMediaScan.apk"
+  "size": 2300880,
+  "sha256": "a52e5dedb481180176846086d4d808d5db1abe898a30362c30fec897412660d1",
+  "date": "2026-12-03",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.1/EbsMediaScan.apk"
 }
