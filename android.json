@@ -1,11 +1,11 @@
 {
-  "version": "2.8.5",
-  "build": 21,
+  "version": "2.8.6",
+  "build": 22,
   "notes": [
-    "Biểu đồ và bản đồ không còn kẹt ở Đang tải khi chuyển trang nhanh; bỏ tin ghi ngày sai ở tương lai"
+    "Bản đồ hotspot trong nước mới (34 tỉnh, thành, có Hoàng Sa và Trường Sa); sửa bản đồ không tải được nền trên điện thoại"
   ],
-  "size": 2310048,
-  "sha256": "9a19404b932dbf42f82cc0bd740b8c6d94a87231a93e8b85c01d25dec179214f",
+  "size": 2380632,
+  "sha256": "338fbd6f29d814d43ec0b4b1a529a94aefa0bc41a726f01561243fb44f084aee",
   "date": "2026-12-10",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.5/EbsMediaScan.apk"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.6/EbsMediaScan.apk"
 }
