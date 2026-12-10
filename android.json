@@ -1,11 +1,11 @@
 {
-  "version": "2.8.3",
-  "build": 19,
+  "version": "2.8.5",
+  "build": 21,
   "notes": [
-    "Thêm Lựa chọn lĩnh vực (điện thoại hiện xem Y tế); bản đồ hotspot không còn đứng khi đổi lĩnh vực; giao diện thẻ gọn hơn trên màn hình nhỏ"
+    "Biểu đồ và bản đồ không còn kẹt ở Đang tải khi chuyển trang nhanh; bỏ tin ghi ngày sai ở tương lai"
   ],
-  "size": 2309868,
-  "sha256": "de707e2dd936418a843c1625e9fd54fb419ce52e4307986b72e38b7f3b1b4439",
+  "size": 2310048,
+  "sha256": "9a19404b932dbf42f82cc0bd740b8c6d94a87231a93e8b85c01d25dec179214f",
   "date": "2026-12-10",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.3/EbsMediaScan.apk"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.5/EbsMediaScan.apk"
 }
