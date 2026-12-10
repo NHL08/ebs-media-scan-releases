@@ -1,11 +1,11 @@
 {
-  "version": "2.8.3",
-  "build": 18,
+  "version": "2.8.5",
+  "build": 20,
   "notes": [
-    "Thêm Lựa chọn lĩnh vực (điện thoại hiện xem Y tế); bản đồ hotspot không còn đứng khi đổi lĩnh vực"
+    "Biểu đồ và bản đồ không còn kẹt khi chuyển trang nhanh; bỏ tin ghi ngày sai ở tương lai"
   ],
-  "size": 2621872,
-  "sha256": "8d383780f229ac841838b35295549751a980424a21f7532652e885a8af0e1e5c",
+  "size": 2622441,
+  "sha256": "6359c6e3c898205ff7eec6c44ff5e9e74fc7f3054aba2639336311fba026f7f9",
   "date": "2026-12-10",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.3/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.5/EbsMediaScan.ipa"
 }
