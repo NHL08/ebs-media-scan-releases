@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.8.5",
+          "buildVersion": "20",
+          "date": "2026-12-10",
+          "localizedDescription": "• Biểu đồ và bản đồ không còn kẹt khi chuyển trang nhanh; bỏ tin ghi ngày sai ở tương lai",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.5/EbsMediaScan.ipa",
+          "size": 2622441,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.8.3",
           "buildVersion": "18",
           "date": "2026-12-10",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.0/EbsMediaScan.ipa",
           "size": 2574230,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.4.1",
-          "buildVersion": "9",
-          "date": "2026-11-07",
-          "localizedDescription": "• Dùng như app thật: không bôi đen chữ, không phóng to, không nảy trang",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.4.1/EbsMediaScan.ipa",
-          "size": 2255797,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.8.3",
+      "version": "2.8.5",
       "versionDate": "2026-12-10",
-      "versionDescription": "• Thêm Lựa chọn lĩnh vực (điện thoại hiện xem Y tế); bản đồ hotspot không còn đứng khi đổi lĩnh vực",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.3/EbsMediaScan.ipa",
-      "size": 2621872
+      "versionDescription": "• Biểu đồ và bản đồ không còn kẹt khi chuyển trang nhanh; bỏ tin ghi ngày sai ở tương lai",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.5/EbsMediaScan.ipa",
+      "size": 2622441
     }
   ],
   "news": []
