@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.8.7",
+          "buildVersion": "22",
+          "date": "2026-12-11",
+          "localizedDescription": "• Đám mây từ khoá chỉ còn từ khoá của các bộ đang bật",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.7/EbsMediaScan.ipa",
+          "size": 2850532,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.8.6",
           "buildVersion": "21",
           "date": "2026-12-10",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa",
           "size": 2580011,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.5.1",
-          "buildVersion": "11",
-          "date": "2026-11-12",
-          "localizedDescription": "• Hướng dẫn sử dụng viết lại\n• Cài đặt hiện đúng thời điểm tải dữ liệu",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.1/EbsMediaScan.ipa",
-          "size": 2576349,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,10 +118,10 @@
         ],
         "privacy": {}
       },
-      "version": "2.8.6",
-      "versionDate": "2026-12-10",
-      "versionDescription": "• Bản đồ hotspot trong nước mới (34 tỉnh, thành, có Hoàng Sa và Trường Sa); sửa bản đồ không tải được nền trên điện thoại",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.6/EbsMediaScan.ipa",
+      "version": "2.8.7",
+      "versionDate": "2026-12-11",
+      "versionDescription": "• Đám mây từ khoá chỉ còn từ khoá của các bộ đang bật",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.7/EbsMediaScan.ipa",
       "size": 2850532
     }
   ],
