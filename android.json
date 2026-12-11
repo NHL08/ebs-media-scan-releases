@@ -1,11 +1,11 @@
 {
-  "version": "2.8.6",
-  "build": 22,
+  "version": "2.8.7",
+  "build": 23,
   "notes": [
-    "Bản đồ hotspot trong nước mới (34 tỉnh, thành, có Hoàng Sa và Trường Sa); sửa bản đồ không tải được nền trên điện thoại"
+    "Đám mây từ khoá do máy tính gửi lên chỉ còn từ khoá của các bộ đang bật"
   ],
-  "size": 2380632,
-  "sha256": "338fbd6f29d814d43ec0b4b1a529a94aefa0bc41a726f01561243fb44f084aee",
-  "date": "2026-12-10",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.6/EbsMediaScan.apk"
+  "size": 2380636,
+  "sha256": "78733bc4708332fc8ae7c922a1447a9eacb011a5eb90e289cfd8f2257533c0e4",
+  "date": "2026-12-11",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.7/EbsMediaScan.apk"
 }
