@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.8.8",
+          "buildVersion": "23",
+          "date": "2026-12-13",
+          "localizedDescription": "• Giao diện song ngữ Việt / Anh: bấm VI/EN trên đầu trang hoặc chọn trong Người dùng",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.8/EbsMediaScan.ipa",
+          "size": 2927721,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.8.7",
           "buildVersion": "22",
           "date": "2026-12-11",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.6.0/EbsMediaScan.ipa",
           "size": 2585277,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.5.2",
-          "buildVersion": "12",
-          "date": "2026-12-01",
-          "localizedDescription": "• Mở app tức thì bằng dữ liệu đã lưu, tự cập nhật ở nền",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.5.2/EbsMediaScan.ipa",
-          "size": 2580011,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.8.7",
-      "versionDate": "2026-12-11",
-      "versionDescription": "• Đám mây từ khoá chỉ còn từ khoá của các bộ đang bật",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.7/EbsMediaScan.ipa",
-      "size": 2850532
+      "version": "2.8.8",
+      "versionDate": "2026-12-13",
+      "versionDescription": "• Giao diện song ngữ Việt / Anh: bấm VI/EN trên đầu trang hoặc chọn trong Người dùng",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.8/EbsMediaScan.ipa",
+      "size": 2927721
     }
   ],
   "news": []
