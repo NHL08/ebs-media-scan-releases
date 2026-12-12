@@ -1,11 +1,11 @@
 {
-  "version": "2.8.9",
-  "build": 24,
+  "version": "2.9.0",
+  "build": 25,
   "notes": [
-    "Xem nguồn tin theo hai nhóm chính thống và chưa kiểm chứng; hộp nhập liệu không tự đóng khi bấm ra ngoài"
+    "Cập nhật danh sách nguồn tin 24h.com.vn"
   ],
-  "size": 2933062,
-  "sha256": "0b24852cf00eb8a75217d33b6b0a3b3ebce9806d86bd982a3e324fc712dd42b8",
+  "size": 2932972,
+  "sha256": "bf967800429ce7585c41d9f2615fb20c0784d16c513e104ec8e5a7e0c8f55e5f",
   "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.9/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.0/EbsMediaScan.ipa"
 }
