@@ -1,11 +1,11 @@
 {
-  "version": "2.8.7",
-  "build": 23,
+  "version": "2.8.8",
+  "build": 24,
   "notes": [
-    "Đám mây từ khoá do máy tính gửi lên chỉ còn từ khoá của các bộ đang bật"
+    "Giao diện song ngữ Việt / Anh: bấm VI/EN trên đầu trang hoặc chọn trong Người dùng"
   ],
-  "size": 2380636,
-  "sha256": "78733bc4708332fc8ae7c922a1447a9eacb011a5eb90e289cfd8f2257533c0e4",
-  "date": "2026-12-11",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.7/EbsMediaScan.apk"
+  "size": 2405089,
+  "sha256": "f775d7654f2c8e4a98e7b823429858d731416671b9c9a8b949432b757f8d0821",
+  "date": "2026-12-13",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.8/EbsMediaScan.apk"
 }
