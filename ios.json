@@ -1,11 +1,11 @@
 {
-  "version": "2.8.8",
-  "build": 23,
+  "version": "2.8.9",
+  "build": 24,
   "notes": [
-    "Giao diện song ngữ Việt / Anh: bấm VI/EN trên đầu trang hoặc chọn trong Người dùng"
+    "Xem nguồn tin theo hai nhóm chính thống và chưa kiểm chứng; hộp nhập liệu không tự đóng khi bấm ra ngoài"
   ],
-  "size": 2927721,
-  "sha256": "32ac90935cb354d2f8fb5f45a7a13b370471a0e271e010c7b07f952853daa017",
+  "size": 2933062,
+  "sha256": "0b24852cf00eb8a75217d33b6b0a3b3ebce9806d86bd982a3e324fc712dd42b8",
   "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.8/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.9/EbsMediaScan.ipa"
 }
