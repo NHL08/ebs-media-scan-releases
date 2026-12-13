@@ -1,11 +1,11 @@
 {
-  "version": "2.9.1",
-  "build": 27,
+  "version": "2.9.2",
+  "build": 28,
   "notes": [
-    "Biểu đồ truyền thông, xu hướng và đám mây từ khoá tách thành Việt Nam và Quốc tế"
+    "Màn Sự kiện trong mục Biểu đồ: các bài về cùng một đợt dịch được gộp lại, có dòng thời gian và số nguồn. Hiện sau khi máy tính bản 2.9.2 đồng bộ"
   ],
-  "size": 2416833,
-  "sha256": "df0e6d3916d064492dd41c63f6cdc056006b353392a64a3836ad84d6d1358c18",
+  "size": 2424181,
+  "sha256": "1d1a0cae47057fddbdbbb551d98f6f74084c4bbdd0f5ea53fabfa482dea46308",
   "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.1/EbsMediaScan.apk"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.2/EbsMediaScan.apk"
 }
