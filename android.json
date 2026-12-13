@@ -1,11 +1,11 @@
 {
-  "version": "2.9.0",
-  "build": 26,
+  "version": "2.9.1",
+  "build": 27,
   "notes": [
-    "Cập nhật danh sách nguồn tin 24h.com.vn"
+    "Biểu đồ truyền thông, xu hướng và đám mây từ khoá tách thành Việt Nam và Quốc tế"
   ],
-  "size": 2406765,
-  "sha256": "608f637e2173ea8905600749a01878bf93c327a4b75f78bc18ee0d94111ce315",
+  "size": 2416833,
+  "sha256": "df0e6d3916d064492dd41c63f6cdc056006b353392a64a3836ad84d6d1358c18",
   "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.0/EbsMediaScan.apk"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.1/EbsMediaScan.apk"
 }
