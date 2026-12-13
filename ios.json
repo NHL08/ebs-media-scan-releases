@@ -1,11 +1,11 @@
 {
-  "version": "2.9.0",
-  "build": 25,
+  "version": "2.9.1",
+  "build": 26,
   "notes": [
-    "Cập nhật danh sách nguồn tin 24h.com.vn"
+    "Tách biểu đồ Việt Nam / Quốc tế"
   ],
-  "size": 2932972,
-  "sha256": "bf967800429ce7585c41d9f2615fb20c0784d16c513e104ec8e5a7e0c8f55e5f",
+  "size": 2962077,
+  "sha256": "a7e02a47a98a375b97564455894c7b554c0efb9e92cfe98dadd3f9f6860b6163",
   "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.0/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.1/EbsMediaScan.ipa"
 }
