@@ -1,11 +1,11 @@
 {
-  "version": "2.9.2",
-  "build": 27,
+  "version": "2.9.3",
+  "build": 28,
   "notes": [
-    "Màn Sự kiện"
+    "Xem báo cáo tín hiệu sớm."
   ],
-  "size": 2988496,
-  "sha256": "ede53a765ef69527d88ec17075c9ca5fe454642e76d0dbfd71bc1d8857f99a0e",
+  "size": 2991378,
+  "sha256": "356948ee8df68b9890bfdd2f5d01ef2abed25ae9edc014d0f0a06b947a2b2609",
   "date": "2026-12-14",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.2/EbsMediaScan.ipa"
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.3/EbsMediaScan.ipa"
 }
