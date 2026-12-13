@@ -1,11 +1,11 @@
 {
-  "version": "2.9.2",
-  "build": 28,
+  "version": "2.9.3",
+  "build": 29,
   "notes": [
-    "Màn Sự kiện trong mục Biểu đồ: các bài về cùng một đợt dịch được gộp lại, có dòng thời gian và số nguồn. Hiện sau khi máy tính bản 2.9.2 đồng bộ"
+    "Xem báo cáo tín hiệu sớm: số ca, số tử vong theo báo chí kèm câu gốc"
   ],
-  "size": 2424181,
-  "sha256": "1d1a0cae47057fddbdbbb551d98f6f74084c4bbdd0f5ea53fabfa482dea46308",
-  "date": "2026-12-13",
-  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.2/EbsMediaScan.apk"
+  "size": 2425049,
+  "sha256": "919f47e617668b31a8826d839436a525af09d9bb2855a108e0977e4dd49f7576",
+  "date": "2026-12-14",
+  "url": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.3/EbsMediaScan.apk"
 }
