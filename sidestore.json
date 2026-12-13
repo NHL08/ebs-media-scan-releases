@@ -22,6 +22,15 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "2.9.2",
+          "buildVersion": "27",
+          "date": "2026-12-14",
+          "localizedDescription": "• Màn Sự kiện",
+          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.2/EbsMediaScan.ipa",
+          "size": 2988496,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.9.1",
           "buildVersion": "26",
           "date": "2026-12-13",
@@ -101,15 +110,6 @@
           "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.8.2/EbsMediaScan.ipa",
           "size": 2614383,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "2.7.1",
-          "buildVersion": "16",
-          "date": "2026-12-03",
-          "localizedDescription": "• Đồng bộ phiên bản với máy tính",
-          "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.7.1/EbsMediaScan.ipa",
-          "size": 2588695,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -118,11 +118,11 @@
         ],
         "privacy": {}
       },
-      "version": "2.9.1",
-      "versionDate": "2026-12-13",
-      "versionDescription": "• Tách biểu đồ Việt Nam / Quốc tế",
-      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.1/EbsMediaScan.ipa",
-      "size": 2962077
+      "version": "2.9.2",
+      "versionDate": "2026-12-14",
+      "versionDescription": "• Màn Sự kiện",
+      "downloadURL": "https://github.com/NHL08/ebs-media-scan-releases/releases/download/v2.9.2/EbsMediaScan.ipa",
+      "size": 2988496
     }
   ],
   "news": []
